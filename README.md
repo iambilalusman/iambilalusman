@@ -4,8 +4,9 @@
 <h3 align="left">Frontend Developer | learning Full-Stack Development</h3>
 
 <p align="left">
- I'm a Frontend Developer learning Full-Stack Development. I enjoy building modern web applications and improving my skills through practical projects.
-</p>
+I'm a Frontend Developer learning Full-Stack Development and a Content Creator. I create motivational and discipline-focused videos to help people build confidence, improve themselves, and stay consistent with their goals.
+
+Want to know more about me? Check out my Instagram, YouTube, or Portfolio!</p>
 
 ---
 
