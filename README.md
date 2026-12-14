@@ -6,7 +6,7 @@
 <p align="left">
 I'm a Frontend Developer learning Full-Stack Development and a Content Creator. I create motivational and discipline-focused videos to help people build confidence, improve themselves, and stay consistent with their goals.
 
-Want to know more about me? Check out my Instagram, YouTube, or Portfolio!</p>
+Want to know more about me? Check out my Instagram, YouTube, and Portfolio!</p>
 
 ---
 
