@@ -30,12 +30,18 @@ I enjoy building web applications and exploring new technologies through hands-o
 
 ### 🌐 Connect With Me
 
+
 <p align="left">
-  <a href="https://whereisbilal.vercel.app/">
+  <a href="https://iambilalusman.vercel.app/">
     <img src="https://img.icons8.com/fluency/48/domain.png" width="45" alt="Portfolio" />
   </a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/whereisbilal/">
+  <a href="https://www.linkedin.com/in/iambilalusman/">
     <img src="https://skillicons.dev/icons?i=linkedin" width="45" alt="LinkedIn" />
   </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:imbilalusman@gmail.com">
+    <img src="https://img.icons8.com/fluency/48/gmail.png" width="45" alt="Email" />
+  </a>
 </p>
+
